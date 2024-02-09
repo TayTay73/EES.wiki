@@ -6,18 +6,12 @@
 
 1. Introduction:
 
-Briefly explain the purpose of the knowledge base and its benefits for the training department.
-Mention the key features, like clickable email drafts, file openings, and subject linking.
-Highlight the target audience (training department personnel).
+This is a guide as well as notes for the Training Department. These pages will include clickable templates for emails, invites, and docs. I eventually will have troubleshooting for all programs that have clickable links and references to manuals. The goal here is to create a seamless guide to anything the training department may encounter.
 
-2. Getting Started:
-
-Explain how to access and navigate the knowledge base (e.g., where it's hosted, login information).
-Provide basic instructions on what users can expect to find inside.
+Most of these pages will be located in the training events folder on the EES drive.  I'm creating this wiki to see how well it works over using word docs and sifting through folders.  It also allows for individuals that do not have direct access to the training folder to have something to use.
 
 3. Key Features:
 
-Break down the core features in detail:
 Email Drafts: How to click and paste pre-written email drafts related to specific topics.
 File Access: How to open relevant files (Excel, PDF) directly from the knowledge base.
 Subject Linking: Explain how linked subjects help with troubleshooting and exploring related information.
@@ -29,20 +23,11 @@ Provide some search tips or navigation strategies.
 
 5. Contributing:
 
-If applicable, explain how training department personnel can contribute to the knowledge base by adding new entries or updating existing ones.
+If you are using this wiki and have additions or notes to add please contact training at EES.
 
 6. Additional Resources:
 
 Include links to any relevant resources, such as training materials or reference websites.
 
-7. Contact Information:
-
-Provide details on who to contact for feedback, suggestions, or technical issues.
-Images:
 
 Consider adding screenshots or diagrams to visually illustrate key features and workflows.
-Remember:
-
-Keep the language concise and clear, aimed at your target audience.
-Use headings and bullet points for easy navigation.
-Consider adding links to specific entries within the knowledge base for demonstration purposes.
