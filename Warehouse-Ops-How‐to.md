@@ -54,7 +54,7 @@
 
 - [ ] 2. Add attendees as needed. Refer to the next section
 
-><span style="color: red;">When adding attendees be sure to pair them properly to rooms and color code each room to help with.</span>
+>When adding attendees be sure to pair them properly to rooms and color code each room to help with.
 
 - [ ] Finished
 
@@ -74,7 +74,7 @@
   - use a [template] If needed
       >a company wide email may be sent out requesting attendees. (Last Resort)
 
-- [ ] 4. Once the list has reached the max number <span style="color: red;">(25)</span> add any additional request to a reserve list.
+- [ ] 4. Once the list has reached the max number (25) add any additional request to a reserve list.
 
 - [ ] Finished
 
@@ -85,7 +85,7 @@
 
 - [ ] 1. Email Hotel with attendee list to create reservations of actual number of rooms
   - If attendees request their own room.  
-      ><span style="color: red;">Be sure to have a confirmation from store manager. The cost comes from their store.</span>
+      >Be sure to have a confirmation from store manager. The cost comes from their store.
 - [ ] 2. Start the process of creating a contract with the hotel
     >Not using contracts to receive a company rate?  It may be beneficial to do set this up.
 - [ ] 3. Save the confirmation and place confirmation numbers on Attendee excel for future use.
